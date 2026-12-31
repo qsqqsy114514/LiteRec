@@ -1,0 +1,15 @@
+# 构建产物
+bin/
+obj/
+
+# Visual Studio / Rider
+.vs/
+*.user
+*.suo
+*.userprefs
+
+# 其他
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log

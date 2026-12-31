@@ -1,0 +1,46 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- ScreenRecorderLib only ships x64 / x86 / ARM64 native binaries. This app targets x64. -->
+    <TreatAsLocalProperty>Platform</TreatAsLocalProperty>
+    <Platform>x64</Platform>
+    <Platforms>x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>LiteRec</RootNamespace>
+    <AssemblyName>LiteRec</AssemblyName>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationVisualStyles>true</ApplicationVisualStyles>
+    <ApplicationUseCompatibleTextRendering>false</ApplicationUseCompatibleTextRendering>
+
+    <Version>1.0.0</Version>
+    <Product>LiteRec 轻录</Product>
+    <AssemblyTitle>LiteRec 轻录</AssemblyTitle>
+    <Description>轻量、高清、高帧率的 Windows 屏幕录制工具</Description>
+    <Company>LiteRec</Company>
+    <Copyright>MIT License</Copyright>
+    <NeutralLanguage>zh-CN</NeutralLanguage>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+    <DebugSymbols Condition="'$(Configuration)' == 'Release'">false</DebugSymbols>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ScreenRecorderLib" Version="7.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\app.ico" LogicalName="LiteRec.Assets.app.ico" />
+    <EmbeddedResource Include="Assets\rec.ico" LogicalName="LiteRec.Assets.rec.ico" />
+    <EmbeddedResource Include="Assets\app.png" LogicalName="LiteRec.Assets.app.png" />
+  </ItemGroup>
+
+</Project>
